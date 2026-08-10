@@ -26,21 +26,21 @@ function ShipWheel({ className }: { className?: string }) {
 const services = [
   {
     title: "Starter Session",
-    price: "$299",
+    price: "$150",
     tag: "Good starting point",
     description: "One focused hour to map your situation, assess UC eligibility, find your best campus and major combos, and leave with a clear roadmap.",
     features: ["1-hour 1:1 strategy session", "UC eligibility + GPA assessment", "Campus and major fit analysis", "1 week of follow-up email Q&A"],
   },
   {
     title: "Full Application",
-    price: "$899",
+    price: "$500",
     tag: "Most students choose this",
     description: "From first draft to submission. All 4 PIQs, TAG guidance, prerequisite planning, and a full review before you hit submit.",
     features: ["Everything in Starter", "All 4 Personal Insight Questions: drafted, workshopped, and finalized", "TAG guidance for eligible campuses", "Application review before you submit", "3 months of email support"],
   },
   {
     title: "Full Year",
-    price: "$1,999",
+    price: "$1,500",
     tag: "For early planners",
     description: "Start from the beginning of your CC journey and have me with you all the way through acceptance: course selection, GPA strategy, the works.",
     features: ["Everything in Full Application", "Semester-by-semester course planning", "GPA recovery strategy if needed", "Unlimited 1:1 sessions", "Waitlist and appeal letters", "Priority 24-hr response"],
