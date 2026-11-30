@@ -8,7 +8,11 @@ export default function Footer() {
         <div className="text-center text-xs">
           Independent transfer counseling · Sunnyvale, CA · Not affiliated with the University of California
         </div>
-        <a href="/#contact" className="hover:text-[#2a1408] transition-colors">Work with me →</a>
+        <div className="flex items-center gap-5">
+          <a href="/methodology" className="hover:text-[#2a1408] transition-colors">Methodology</a>
+          <a href="/blog" className="hover:text-[#2a1408] transition-colors">Newsletter</a>
+          <a href="/#contact" className="hover:text-[#2a1408] transition-colors">Work with me →</a>
+        </div>
       </div>
     </footer>
   );

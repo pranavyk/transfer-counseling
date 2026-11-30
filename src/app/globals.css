@@ -15,3 +15,126 @@ html {
     font-family: var(--font-playfair), Georgia, serif;
   }
 }
+
+/* Rendered markdown for blog posts. */
+.post-body {
+  color: #6b4f38;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+.post-body > * + * {
+  margin-top: 1.25em;
+}
+
+.post-body h2 {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #2a1408;
+  margin-top: 2.25em;
+  margin-bottom: 0.6em;
+}
+
+.post-body h3 {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #2a1408;
+  margin-top: 1.9em;
+  margin-bottom: 0.5em;
+}
+
+.post-body strong {
+  color: #2a1408;
+  font-weight: 600;
+}
+
+.post-body a {
+  color: #c4714a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.post-body a:hover {
+  color: #7ab4d4;
+}
+
+.post-body ul,
+.post-body ol {
+  padding-left: 1.4em;
+}
+
+.post-body ul { list-style: disc; }
+.post-body ol { list-style: decimal; }
+
+.post-body li { margin-top: 0.5em; }
+.post-body li::marker { color: #c4714a; }
+
+.post-body blockquote {
+  border-left: 3px solid #c4714a;
+  padding-left: 1.25em;
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1.55;
+  color: #2a1408;
+}
+
+.post-body code {
+  background: #f0e8d8;
+  border: 1px solid #e8d5b5;
+  border-radius: 6px;
+  padding: 0.12em 0.4em;
+  font-size: 0.9em;
+}
+
+.post-body pre {
+  background: #2a1408;
+  color: #f0e8d8;
+  border-radius: 12px;
+  padding: 1.25em;
+  overflow-x: auto;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.post-body pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+
+.post-body hr {
+  border: 0;
+  border-top: 1px solid rgba(42, 20, 8, 0.1);
+  margin-top: 2.5em;
+  margin-bottom: 2.5em;
+}
+
+.post-body img {
+  border-radius: 12px;
+  max-width: 100%;
+  height: auto;
+}
+
+.post-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.post-body th,
+.post-body td {
+  border: 1px solid #e8d5b5;
+  padding: 0.6em 0.8em;
+  text-align: left;
+}
+
+.post-body th {
+  background: #f0e8d8;
+  color: #2a1408;
+  font-weight: 600;
+}

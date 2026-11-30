@@ -119,9 +119,9 @@ export default function Contact() {
                     onChange={(e) => setForm({ ...form, service: e.target.value })}
                   >
                     <option value="">Select a package</option>
-                    <option value="starter">Starter Session ($299)</option>
-                    <option value="full">Full Application ($899)</option>
-                    <option value="premium">Full Year ($1,999)</option>
+                    <option value="starter">Starter Session ($150)</option>
+                    <option value="full">Full Application ($500)</option>
+                    <option value="premium">Full Year ($1,500)</option>
                     <option value="unsure">Not sure yet</option>
                   </select>
                 </div>

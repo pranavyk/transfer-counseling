@@ -22,16 +22,18 @@ export default function Nav() {
           </svg>
           <span>P2<span className="text-[#7ab4d4]">Transfers</span></span>
         </a>
-        <div className="hidden md:flex items-center gap-8">
-          <a href="/deadlines" className="text-sm text-[#c9b8a8] hover:text-[#faf7f0] transition-colors">Timelines</a>
+        <div className="hidden lg:flex items-center gap-6">
           <a href="/#services" className="text-sm text-[#c9b8a8] hover:text-[#faf7f0] transition-colors">Services</a>
+          <a href="/methodology" className="text-sm text-[#c9b8a8] hover:text-[#faf7f0] transition-colors">Methodology</a>
+          <a href="/deadlines" className="text-sm text-[#c9b8a8] hover:text-[#faf7f0] transition-colors">Timelines</a>
+          <a href="/blog" className="text-sm text-[#c9b8a8] hover:text-[#faf7f0] transition-colors">Newsletter</a>
           <a href="/#about" className="text-sm text-[#c9b8a8] hover:text-[#faf7f0] transition-colors">About</a>
           <a href="/#testimonials" className="text-sm text-[#c9b8a8] hover:text-[#faf7f0] transition-colors">Results</a>
           <a href="/#contact" className="bg-[#7ab4d4] text-[#1e1208] text-sm px-5 py-2.5 rounded-full font-semibold hover:bg-[#8fc4e4] transition-colors">
             Work with me
           </a>
         </div>
-        <button className="md:hidden text-[#faf7f0]" onClick={() => setOpen(!open)}>
+        <button className="lg:hidden text-[#faf7f0]" onClick={() => setOpen(!open)}>
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             {open
               ? <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -41,9 +43,11 @@ export default function Nav() {
         </button>
       </div>
       {open && (
-        <div className="md:hidden border-t border-white/5 px-6 py-4 flex flex-col gap-4 bg-[#1e1208]">
-          <a href="/deadlines" onClick={() => setOpen(false)} className="text-sm text-[#c9b8a8]">Timelines</a>
+        <div className="lg:hidden border-t border-white/5 px-6 py-4 flex flex-col gap-4 bg-[#1e1208]">
           <a href="/#services" onClick={() => setOpen(false)} className="text-sm text-[#c9b8a8]">Services</a>
+          <a href="/methodology" onClick={() => setOpen(false)} className="text-sm text-[#c9b8a8]">Methodology</a>
+          <a href="/deadlines" onClick={() => setOpen(false)} className="text-sm text-[#c9b8a8]">Timelines</a>
+          <a href="/blog" onClick={() => setOpen(false)} className="text-sm text-[#c9b8a8]">Newsletter</a>
           <a href="/#about" onClick={() => setOpen(false)} className="text-sm text-[#c9b8a8]">About</a>
           <a href="/#testimonials" onClick={() => setOpen(false)} className="text-sm text-[#c9b8a8]">Results</a>
           <a href="/#contact" onClick={() => setOpen(false)} className="bg-[#7ab4d4] text-[#1e1208] text-sm px-5 py-2.5 rounded-full font-semibold text-center">
